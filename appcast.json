@@ -1,0 +1,10 @@
+{
+    "version": "1.1.0",
+    "build": 2,
+    "downloadURL": "https://github.com/Vladou777/produus/releases/download/v1.1.0/Produus-1.1.0.zip",
+    "pageURL": "https://github.com/Vladou777/produus/releases/latest",
+    "publishedAt": "2026-11-27",
+    "minimumSystemVersion": "14.0",
+    "sha256": "a91c673964821c0da3afab560ca281b6b830ec9c389dedc2528db8285e71a26e",
+    "notes": "Автообновление, раздел «Что нового», пункт «Проверить обновление…» в меню приложения."
+}
